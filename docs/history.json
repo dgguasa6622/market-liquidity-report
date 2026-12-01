@@ -93,5 +93,10 @@
     "repo_net": 200.0,
     "bona_outstanding": 64000.0,
     "mlf_net": 72000.0
+  },
+  "2026-12-01": {
+    "repo_net": 200.0,
+    "bona_outstanding": 64000.0,
+    "mlf_net": 72000.0
   }
 }
