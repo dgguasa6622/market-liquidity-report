@@ -1,19 +1,4 @@
 {
-  "2026-11-11": {
-    "repo_net": 0.0,
-    "bona_outstanding": 65000.0,
-    "mlf_net": 64000.0
-  },
-  "2026-11-12": {
-    "repo_net": 0.0,
-    "bona_outstanding": 65000.0,
-    "mlf_net": 64000.0
-  },
-  "2026-11-13": {
-    "repo_net": 3000.0,
-    "bona_outstanding": 65000.0,
-    "mlf_net": 64000.0
-  },
   "2026-11-16": {
     "repo_net": 3000.0,
     "bona_outstanding": 64000.0,
@@ -95,6 +80,11 @@
     "mlf_net": 72000.0
   },
   "2026-12-11": {
+    "repo_net": 0.0,
+    "bona_outstanding": 59000.0,
+    "mlf_net": 72000.0
+  },
+  "2026-12-14": {
     "repo_net": 0.0,
     "bona_outstanding": 59000.0,
     "mlf_net": 72000.0
