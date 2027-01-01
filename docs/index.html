@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>市场流动性统计报告 - 2026-12-31</title>
+    <title>市场流动性统计报告 - 2027-01-01</title>
     <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -106,7 +106,7 @@
         <div class="header">
             <h1>市场流动性统计报告</h1>
             <div class="subtitle">中国人民银行公开市场业务数据汇总</div>
-            <div class="date">统计日期：2026-12-31 | 数据自动更新</div>
+            <div class="date">统计日期：2027-01-01 | 数据自动更新</div>
         </div>
         <div class="content">
             <div class="summary-cards">
@@ -115,9 +115,9 @@
                     <div class="amount">0</div>
                     <div class="unit">亿元（近2个月）</div>
                     <div class="detail">
-                        总投放：3,350亿元<br>
-                        总到期：3,350亿元<br>
-                        操作次数：46次
+                        总投放：3,200亿元<br>
+                        总到期：3,200亿元<br>
+                        操作次数：45次
                     </div>
                 </div>
                 <div class="card">
@@ -149,16 +149,16 @@
                 </h2>
                 <div class="chart-container" id="repoChart"></div>
                 <div class="stats-grid">
-                    <div class="stat-box"><div class="number">46</div><div class="label">操作次数</div></div>
-                    <div class="stat-box"><div class="number">3,350</div><div class="label">总投放量（亿元）</div></div>
-                    <div class="stat-box"><div class="number">3,350</div><div class="label">总到期量（亿元）</div></div>
+                    <div class="stat-box"><div class="number">45</div><div class="label">操作次数</div></div>
+                    <div class="stat-box"><div class="number">3,200</div><div class="label">总投放量（亿元）</div></div>
+                    <div class="stat-box"><div class="number">3,200</div><div class="label">总到期量（亿元）</div></div>
                     <div class="stat-box"><div class="number">0</div><div class="label">净投放量（亿元）</div></div>
                 </div>
                 <table class="data-table">
                     <thead><tr><th>序号</th><th>操作日期</th><th>期限</th><th>操作利率</th><th>中标量（亿元）</th><th>到期日期</th><th>状态</th></tr></thead>
                     <tbody><tr>
             <td>1</td>
-            <td class="highlight">2026-12-31</td>
+            <td>2026-12-31</td>
             <td>7天</td>
             <td>1.40%</td>
             <td>0</td>
@@ -561,15 +561,6 @@
             <td>2026-11-09</td>
             <td><span class="badge badge-info">无操作</span></td>
         </tr>
-<tr>
-            <td>46</td>
-            <td>2026-10-30</td>
-            <td>7天</td>
-            <td>1.40%</td>
-            <td>150</td>
-            <td>2026-11-06</td>
-            <td><span class="badge badge-danger">已到期</span></td>
-        </tr>
 </tbody>
                 </table>
             </div>
@@ -867,7 +858,7 @@
         </div>
         <div class="footer">
             <p>数据来源：中国人民银行官网（www.pbc.gov.cn）</p>
-            <p>统计时间：2026-12-31 | 本报告由GitHub Actions自动生成，仅供参考</p>
+            <p>统计时间：2027-01-01 | 本报告由GitHub Actions自动生成，仅供参考</p>
         </div>
     </div>
     
@@ -878,20 +869,20 @@
             tooltip: { trigger: 'axis', axisPointer: { type: 'cross' } },
             legend: { data: ['操作量（亿元）', '累计净投放（亿元）'], top: 30 },
             grid: { left: '3%', right: '4%', bottom: '3%', top: 80, containLabel: true },
-            xAxis: { type: 'category', data: ["2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31"], axisLabel: { rotate: 45, fontSize: 11 } },
+            xAxis: { type: 'category', data: ["2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31"], axisLabel: { rotate: 45, fontSize: 11 } },
             yAxis: { type: 'value', name: '金额（亿元）', axisLabel: { formatter: '{value}' } },
             series: [
                 {
                     name: '操作量（亿元）',
                     type: 'bar',
-                    data: [150.0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3000.0, 0, 0, 0, 0, 0, 0, 200.0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                    data: [0, 0, 0, 0, 0, 0, 0, 0, 0, 3000.0, 0, 0, 0, 0, 0, 0, 200.0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
                     itemStyle: { color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [{offset: 0, color: '#4facfe'}, {offset: 1, color: '#00f2fe'}]) },
                     barWidth: '50%'
                 },
                 {
                     name: '累计净投放（亿元）',
                     type: 'line',
-                    data: [150.0, 150.0, 150.0, 150.0, 150.0, 0.0, 0.0, 0.0, 0.0, 0.0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 0.0, 0.0, 200.0, 200.0, 200.0, 200.0, 200.0, 200.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+                    data: [0, 0, 0, 0, 0, 0, 0, 0, 0, 3000.0, 3000.0, 3000.0, 3000.0, 3000.0, 0.0, 0.0, 200.0, 200.0, 200.0, 200.0, 200.0, 200.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
                     smooth: true,
                     lineStyle: { color: '#e74c3c', width: 3 },
                     itemStyle: { color: '#e74c3c' },
